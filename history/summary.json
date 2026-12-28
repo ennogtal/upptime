@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/ennogtal.com.ico",
     "slug": "landing-page",
     "status": "up",
-    "uptime": "60.14%",
+    "uptime": "60.23%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "64.38%",
+    "uptimeYear": "64.66%",
     "time": 547,
-    "timeDay": 855,
-    "timeWeek": 709,
-    "timeMonth": 652,
-    "timeYear": 590,
+    "timeDay": 670,
+    "timeWeek": 727,
+    "timeMonth": 653,
+    "timeYear": 591,
     "dailyMinutesDown": {
       "2026-05-06": 237,
       "2026-05-05": 1440,
@@ -144,8 +144,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -154,18 +153,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ao-e-wt-ef-4",
     "status": "down",
-    "uptime": "12.32%",
+    "uptime": "12.29%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 519,
-    "timeDay": 40,
-    "timeWeek": 49,
+    "time": 518,
+    "timeDay": 64,
+    "timeWeek": 51,
     "timeMonth": 46,
     "timeYear": 245,
     "dailyMinutesDown": {
-      "2026-12-27": 225,
+      "2026-12-28": 249,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -528,8 +528,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -544,9 +543,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.42%",
     "time": 1567,
-    "timeDay": 1486,
-    "timeWeek": 1421,
-    "timeMonth": 1306,
+    "timeDay": 1234,
+    "timeWeek": 1441,
+    "timeMonth": 1305,
     "timeYear": 1611,
     "dailyMinutesDown": {
       "2026-02-19": 371,
